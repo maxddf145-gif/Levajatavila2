@@ -6,15 +6,42 @@
     <title>Lava Rápido — Seu carro com brilho de novo</title>
     <style>
         :root {
-            --primary: #0ea5e9;
+            --primario: #0ea5e9;
             --primary-dark: #0284c7;
             --whatsapp: #22c55e;
             --whatsapp-dark: #16a34a;
             --dark: #0f172a;
-            --slate: #475569;
+            --ardosia: #475569;
             --light: #f8fafc;
             --white: #ffffff;
             --border: #e2e8f0;
         }
         * {
-            box-sizing: border-box;—
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background: var(--light);
+        }
+        .hero {
+            background: linear-gradient(rgba(14, 165, 233, 0.7), rgba(2, 132, 199, 0.7)), url('https://images.unsplash.com/photo-1601362840469-51e44a19b8f2?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+
+            background-position: center;
+            color: #ffffff;
+            text-align: center;
+            padding: 85px 20px;
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>Lava Rápido — Seu carro com brilho de novo</h1>
+        <p>Lavagem rápida, higienização e cuidado automotivo com atendimento ágil.</p>
+    </header>
+</body>
+</html>
